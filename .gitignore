@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv/
+
+# SAM runtime generated artifacts & test media
+sam/data/screenshots/
+sam/data/video_exports/
+sam/data/workspaces/
+sam/data/*.wav
+sam/data/*.db
+sam/data/reports/
+sam/logs/
+*.log
+
+# OS / Editor
+.vscode/
+.idea/
+Thumbs.db
+[Dd]esktop.ini
+
+# Packaging / Distribution outputs
+build/
+dist/
+packaging/output/
+
+
